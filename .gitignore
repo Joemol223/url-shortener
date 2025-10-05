@@ -1,0 +1,21 @@
+# Visual Studio + .NET
+**/.vs/
+**/bin/
+**/obj/
+*.user
+*.suo
+
+# Node / React
+**/node_modules/
+**/.parcel-cache/
+**/.next/
+**/dist/
+**/build/
+
+# OS / Environment
+.DS_Store
+Thumbs.db
+*.env
+
+# Local configs
+appsettings.Development.json
